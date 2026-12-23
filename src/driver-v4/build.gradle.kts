@@ -18,5 +18,5 @@ dependencies {
     runtimeOnly(libs.typesafe.config)
     runtimeOnly(libs.lz4)
     runtimeOnly(libs.snappy)
-    testRuntimeOnly(libs.reactive.streams)
+    runtimeOnly(libs.reactive.streams)
 }
