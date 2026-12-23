@@ -42,9 +42,8 @@ driver with `-PintegrationDriver=4x` or `-PintegrationDriver=3x`. Run one
 class on the 4x driver with `./gradlew :core:integrationTest --tests
 <Name>IT`, and on the 3x driver with `:core:integrationTest3x`.
 The run sets `-Dstress.skipSleeps=true`, which skips the fixed sleeps of
-stress. CI runs these tests on a pull request with the `testcontainers`
-label, and on each push to `master`. The 4x driver must pass. A failure on
-the native driver does not fail the run.
+stress. CI runs these tests with the 4x driver on a pull request with the
+`testcontainers` label, and on each push to `master`. They must pass.
 
 ```java
 StressResult write = new CassandraStress(dir).run("write", "n=2000", "-schema", "keyspace=" + keyspace, REPLICATION);
