@@ -12,7 +12,6 @@ dependencies {
         exclude(group = "io.dropwizard.metrics", module = "metrics-core")
         exclude(group = "org.hdrhistogram", module = "HdrHistogram")
         exclude(group = "com.github.jnr", module = "jnr-posix")
-        exclude(group = "org.reactivestreams", module = "reactive-streams")
     }
     implementation(libs.slf4j.api)
     runtimeOnly(libs.typesafe.config)
