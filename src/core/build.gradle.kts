@@ -20,7 +20,6 @@ dependencies {
 
     testImplementation(project(":driver-v3"))
     testImplementation(project(":driver-v4"))
-    testRuntimeOnly(libs.reactive.streams)
 }
 
 val generateVersionResource = tasks.register("generateVersionResource") {
@@ -67,7 +66,6 @@ testing.suites.register<JvmTestSuite>("integrationTest") {
         implementation(project(":driver-v4"))
         implementation(libs.hdrhistogram)
         runtimeOnly(project(":driver-v3"))
-        runtimeOnly(libs.reactive.streams)
     }
     integrationDriverTasks.forEach { (driver, name) ->
         val target = if (name == this.name) targets.named(name) else targets.register(name)
